@@ -1,0 +1,2 @@
+`MultiEmit`
+- On long, extended sprites, MultiEmit creates the effect of multiple lights controlled as a single one. This can substantially reduce rendering overhead and complexity compared to creating independent lights.
