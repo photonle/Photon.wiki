@@ -20,12 +20,15 @@ In the example above, `meta_name` is the index.
 ***
 ```lua
 meta_name = {
-	AngleOffset = -90
+	AngleOffset = -90 -- default = 0
 }
 ```
 The angle offset _adds_ its value to the `yaw` angle of all its lights. This is generally used to set the yaw of front and rear-facing lights so each actual light can simply be set to `Angle(0, 0, 0)`.
 
 A value of `AngleOffset = -90` will face the lights forward while `AngleOffset = 90` will face the lights backward (assuming each light is set to `Angle(0, 0, 0)`).
+
+#### Rotating Lights
+To make the light rotate (along the yaw axis), you can set `AngleOffset = "R"`.
 
 ### `Meta.MultiEmit`
 
@@ -37,7 +40,7 @@ meta_name = {
 		Vector(-1, 0, 0),
 		Vector(0, 0, 0),
 		Vector(1, 0, 0)
-	}
+	} -- default = nil
 }
 ```
 **EXAMPLE** Renders a row of three lights, separated by 1 point.
@@ -80,4 +83,33 @@ meta_name = {
 	Scale = 1.0
 }
 ```
-Accepts a normal value (`1.0` is the default). This affects the size and brightness
+Accepts a normal value (`1.0` is the default). This affects the size and and therefore the brightness. Internally this scales the size of light effect sprites.
+
+### `Meta.WMult`
+***
+```lua
+meta_name = {
+	WMult = 1.0
+}
+```
+Accepts a normal value (`1.0` is the default). Very similar to the `Scale` property, but only affects the width. At larger values this can appear noticeably distorted. With very long sprites, consider using `Meta.MultiEmit` or breaking it down into multiple smaller lights.
+
+### `Meta.SourceOnly`
+***
+```lua
+meta_name = {
+	SourceOnly = false
+}
+```
+Draws the light source sprite only without any additional effects. This makes the light slightly cheaper to render and can be utilized when working with complex shapes. 
+
+For example, multiple `SourceOnly` lights can be used for individual LEDs that overlap with a fully-rendered "parent" light.
+
+### `Meta.Speed`
+***
+```lua
+meta_name = {
+	Speed = 10
+}
+```
+Only applies to rotating lights (when `AngleOffset = "R"`). Affects how fast the lights rotate. The actual number is arbitrary has no defined unit-of-measure.
