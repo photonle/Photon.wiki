@@ -78,7 +78,7 @@ Accepts a normal value (`1.0` is the default). This affects the size and and the
 ```lua
 WMult = 1.0
 ```
-Accepts a normal value (`1.0` is the default). Very similar to the `Scale` property, but only affects the width. At larger values this can appear noticeably distorted. With very long sprites, consider using [MultiEmit](https://github.com/photonle/Photon/wiki/Meta-Template-Properties#metamultiemit) or breaking it down into multiple smaller lights.
+Accepts a normal value (`1.0` is the default). Very similar to the `Scale` property, but only affects the width. At larger values this can appear noticeably distorted. With very long sprites, consider using [`MultiEmit`](https://github.com/photonle/Photon/wiki/Meta-Template-Properties#metamultiemit) or breaking it down into multiple smaller lights.
 
 ### `Meta.SourceOnly`
 ***
