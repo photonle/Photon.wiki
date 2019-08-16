@@ -19,9 +19,7 @@ In the example above, `meta_name` is the index.
 ### `Meta.AngleOffset`
 ***
 ```lua
-meta_name = {
 	AngleOffset = -90 -- default = 0
-}
 ```
 The angle offset _adds_ its value to the `yaw` angle of all its lights. This is generally used to set the yaw of front and rear-facing lights so each actual light can simply be set to `Angle(0, 0, 0)`.
 
@@ -35,13 +33,11 @@ To make the light rotate (along the yaw axis), you can set `AngleOffset = "R"`.
 ***
 
 ```lua
-meta_name = {
 	MultiEmit = {
 		Vector(-1, 0, 0),
 		Vector(0, 0, 0),
 		Vector(1, 0, 0)
 	} -- default = nil
-}
 ```
 **EXAMPLE** Renders a row of three lights, separated by 1 point.
 
@@ -50,27 +46,21 @@ On longer sprites, `MultiEmit` renders multiple lights operated as one. This gen
 ### `Meta.W`
 ***
 ```lua
-meta_name = {
 	W = 2.1
-}
 ```
 Defines the width of the source `Sprite`.
 
 ### `Meta.H`
 ***
 ```lua
-meta_name = {
 	H = 1.4
-}
 ```
 Defines the height of the source `Sprite`.
 
 ### `Meta.Sprite`
 ***
 ```lua
-meta_name = {
 	Sprite = "sprites/emv/blank"
-}
 ```
 The path to the sprite texture. This is used as the base of the light.
 
@@ -79,27 +69,21 @@ For an invisible source sprite, use `"sprites/emv/blank"`. Please note that ligh
 ### `Meta.Scale`
 ***
 ```lua
-meta_name = {
 	Scale = 1.0
-}
 ```
 Accepts a normal value (`1.0` is the default). This affects the size and and therefore the brightness. Internally this scales the size of light effect sprites.
 
 ### `Meta.WMult`
 ***
 ```lua
-meta_name = {
 	WMult = 1.0
-}
 ```
 Accepts a normal value (`1.0` is the default). Very similar to the `Scale` property, but only affects the width. At larger values this can appear noticeably distorted. With very long sprites, consider using `Meta.MultiEmit` or breaking it down into multiple smaller lights.
 
 ### `Meta.SourceOnly`
 ***
 ```lua
-meta_name = {
 	SourceOnly = false
-}
 ```
 Draws the light source sprite only without any additional effects. This makes the light slightly cheaper to render and can be utilized when working with complex shapes. 
 
@@ -108,8 +92,6 @@ For example, multiple `SourceOnly` lights can be used for individual LEDs that o
 ### `Meta.Speed`
 ***
 ```lua
-meta_name = {
 	Speed = 10
-}
 ```
 Only applies to rotating lights (when `AngleOffset = "R"`). Affects how fast the lights rotate. The actual number is arbitrary has no defined unit-of-measure.
