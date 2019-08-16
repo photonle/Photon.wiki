@@ -45,4 +45,39 @@ meta_name = {
 On longer sprites, `MultiEmit` renders multiple lights operated as one. This generally offers a better appearance than `WMult` without the complexity of defining more individual lights.
 
 ### `Meta.W`
+***
+```lua
+meta_name = {
+	W = 2.1
+}
+```
+Defines the width of the source `Sprite`.
 
+### `Meta.H`
+***
+```lua
+meta_name = {
+	H = 1.4
+}
+```
+Defines the height of the source `Sprite`.
+
+### `Meta.Sprite`
+***
+```lua
+meta_name = {
+	Sprite = "sprites/emv/blank"
+}
+```
+The path to the sprite texture. This is used as the base of the light.
+
+For an invisible source sprite, use `"sprites/emv/blank"`. Please note that lights without source sprites are discouraged because they generally don't look good/natural.
+
+### `Meta.Scale`
+***
+```lua
+meta_name = {
+	Scale = 1.0
+}
+```
+Accepts a normal value (`1.0` is the default). This affects the size and brightness
