@@ -46,21 +46,21 @@ On longer sprites, `MultiEmit` renders multiple lights operated as one. This gen
 ### `Meta.W`
 ***
 ```lua
-	W = 2.1
+W = 2.1
 ```
 Defines the width of the source `Sprite`.
 
 ### `Meta.H`
 ***
 ```lua
-	H = 1.4
+H = 1.4
 ```
 Defines the height of the source `Sprite`.
 
 ### `Meta.Sprite`
 ***
 ```lua
-	Sprite = "sprites/emv/blank"
+Sprite = "sprites/emv/blank"
 ```
 The path to the sprite texture. This is used as the base of the light.
 
@@ -69,21 +69,21 @@ For an invisible source sprite, use `"sprites/emv/blank"`. Please note that ligh
 ### `Meta.Scale`
 ***
 ```lua
-	Scale = 1.0
+Scale = 1.0
 ```
 Accepts a normal value (`1.0` is the default). This affects the size and and therefore the brightness. Internally this scales the size of light effect sprites.
 
 ### `Meta.WMult`
 ***
 ```lua
-	WMult = 1.0
+WMult = 1.0
 ```
-Accepts a normal value (`1.0` is the default). Very similar to the `Scale` property, but only affects the width. At larger values this can appear noticeably distorted. With very long sprites, consider using `Meta.MultiEmit` or breaking it down into multiple smaller lights.
+Accepts a normal value (`1.0` is the default). Very similar to the `Scale` property, but only affects the width. At larger values this can appear noticeably distorted. With very long sprites, consider using [MultiEmit](https://github.com/photonle/Photon/wiki/Meta-Template-Properties#metamultiemit) or breaking it down into multiple smaller lights.
 
 ### `Meta.SourceOnly`
 ***
 ```lua
-	SourceOnly = false
+SourceOnly = false
 ```
 Draws the light source sprite only without any additional effects. This makes the light slightly cheaper to render and can be utilized when working with complex shapes. 
 
@@ -92,6 +92,6 @@ For example, multiple `SourceOnly` lights can be used for individual LEDs that o
 ### `Meta.Speed`
 ***
 ```lua
-	Speed = 10
+Speed = 10
 ```
 Only applies to rotating lights (when `AngleOffset = "R"`). Affects how fast the lights rotate. The actual number is arbitrary has no defined unit-of-measure.
