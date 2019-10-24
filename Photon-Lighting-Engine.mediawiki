@@ -1,0 +1,65 @@
+The Photon Lighting Engine is a [http://garrysmod.com/ Garry's Mod] addon that enables advanced emergency vehicle functionality to compatible vehicles, along-side simple universal lighting and indicators for all supported vehicles.
+
+
+== Lighting Engine Features ==
+* Realistic light brightness and color behavior
+* Camera lens effects
+* Dynamic brightness calculations adjust the lights to look ideal for any environment such as dark tunnels or bright outdoors
+* Comprehensive light
+
+== Basic Lighting Features ==
+* Left/right turn indicators
+* Brake lights
+* Reverse lights
+* Running lights
+* Hazard lights
+
+== Emergency Vehicle Features ==
+
+=== Warning Lights ===
+* Multi-stage lighting (ie Code 1, Code 2, and Code 3)
+* Optional traffic advisor functionality
+* Integration with basic car lights (headlight wig-wags, red/blue color in reverse lights)
+
+=== Scene Lighting ===
+* Realistic lamps and takedown/scene lighting
+* Press single key to enable and change direction of illumination
+
+=== Multiple Light Types ===
+* Light Emitting Diodes (LEDs)
+* Halogen/incandescent pulsing
+* Rotating lights
+* Support for red, blue, amber, white, green as well as a soft and cool white for non-LED lights
+
+=== Over 20 Siren Set Options ===
+* Realistic tones from actual companies such as Whelen and Federal Signal
+* Sirens used by North America, United Kingdom, Denmark, France, Germany, Australia and more
+* Each set includes a Wail and Yelp tone, with most offering Pier/Phaser and Hi-Lo tones
+* The siren set/driver can be switched on any car using the in-game context menu
+
+=== Access to Multiple Realistic Lightbars ===
+* [[Federal Signal Valor]]
+* [[Federal Signal Integrity]]
+* [[Federal Signal Vision SLR]]
+* [[Federal Signal Legend]]
+* [[Whelen Liberty]]
+* [[Whelen Justice]]
+* [[Whelen Legacy]]
+
+=== Create Custom Vehicles for a Server or Roleplay Group ===
+* All custom vehicles will appear in vehicle spawn menu
+* Customize and pre-set the bodygroups, skin, color, siren driver
+* Add or define any custom lightbars or other warning-light equipment
+* Add additional decorative props that spawn and remain with vehicle
+* Define and apply a skin without using up any of the vehicle's skin indexes (this also means your skin would work for all players regardless of other skins they have installed)
+
+=== Comprehensive Developer Features ===
+* Any car can be added from scratch
+* Every feature available by default or demonstration vehicles can be implemented
+* Ability to add your very own custom props if desired
+* Setup your vehicle to utilize custom props, pre-defined lightbars and bodygroups that seamlessly adjust through the in-game menu
+
+=== Dynamic Customization on Certain Vehicles ===
+* Change siren to any available driver
+* Swap out pre-defined lightbars through an easy-to-use menu
+* Adjust bodygroups on supported vehicles and the lights will automatically adjust to any combination
