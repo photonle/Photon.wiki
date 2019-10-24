@@ -15,7 +15,7 @@ Check out the [[Component Library]]
 
 == Developer References ==
 * [[Emergency Vehicle Properties]]
-* Supported Meta Properties
+* [[Meta-Template-Properties|Supported Meta Properties]]
 * [[Colors]]
 * How do I...
 
