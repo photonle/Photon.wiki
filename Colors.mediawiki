@@ -1,0 +1,92 @@
+Photon contains a library of predefined colors. Each color in the library has several sub-colors that make up various elements of the actual light effect.
+
+== Referencing ==
+While the vast majority of Photon vehicle files refer to colors with single characters, this approach is an additional "helper" feature. Each single character is actually a local reference to a string, which is then used as a key to obtain the actual color values. To use the standard Photon color abbreviations, you may use this snippet:
+
+<pre>
+local A = "AMBER"
+local R = "RED"
+local DR = "D_RED"
+local B = "BLUE"
+local W = "WHITE"
+local CW = "C_WHITE"
+local SW = "S_WHITE"
+local G = "GREEN"
+local RB = "BLUE/RED"
+</pre>
+
+== Standard Colors ==
+
+=== Blue ===
+
+<strong>Index:</strong> BLUE
+
+<strong>Abbreviation:</strong> B
+
+<strong>Purpose:</strong> Any blue light source
+
+=== Red ===
+
+<strong>Index:</strong> RED
+
+<strong>Abbreviation:</strong> R
+
+<strong>Purpose:</strong> Bright red light source, used for LED and halogen primarily, actively for incandescent
+
+=== Dark Red ===
+
+<strong>Index:</strong> D_RED
+
+<strong>Abbreviation:</strong> DR
+
+<strong>Purpose:</strong> Dim red, primarily on car lights where there is a red cover over the light source. While Photon has integrated functionality to give the illusion of decreased brightness, the dark red color emphasizes this based on its standard use on basic car lighting.
+
+=== Amber ===
+
+<strong>Index:</strong> AMBER
+
+<strong>Abbreviation:</strong> A
+
+<strong>Purpose:</strong> Amber light source, also perceived as yellow or orange
+
+=== Green ===
+
+<strong>Index:</strong> GREEN
+
+<strong>Abbreviation:</strong> G
+
+<strong>Purpose:</strong> Green light source, originated to be used on LED panels
+
+=== White ===
+
+<strong>Index:</strong> WHITE
+
+<strong>Abbreviation:</strong> W
+
+<strong>Purpose:</strong> White light emitted by an LED
+
+=== Soft White ===
+
+<strong>Index:</strong> S_WHITE
+
+<strong>Abbreviation:</strong> SW
+
+<strong>Purpose:</strong> Soft white light, generally originates from halogen or incandescent sources. Soft refers to a lower color temperature.
+
+=== Cool White ===
+
+<strong>Index:</strong> C_WHITE
+
+<strong>Abbreviation:</strong> CW
+
+<strong>Purpose:</strong> Cool or hard white light, generally from a xenon bulb. Cool is an allusion to the bluish appearance, although it imitates a higher color temperature.
+
+== Specialty Colors ==
+
+=== Red/Blue ===
+
+<strong>Full name:</strong> "RED/BLUE" or "BLUE/RED" (swapping the order changes the light direction)
+
+<strong>Abbreviation:</strong> RB
+
+<strong>Purpose:</strong> This is a specialized feature to primarily cater to the [[Federal Signal Vision SLR]] lightbar, where the color of the rotating light has the appearance of changing colors depending on which direction the light is facing. The color listed first in the order is displayed forwards while the latter color is displayed facing the rear. The forward-slash "/" differentiates the color, so any combination of colors will work.
