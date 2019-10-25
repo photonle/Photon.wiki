@@ -5,6 +5,11 @@ This page is designed to serve as a reference for the different sections in an e
 
 This defines the default siren driver used by the vehicle. The number references how the sirens are internally indexed. For a complete list of available sirens, please see the [[Siren Index]].
 
+== EMV.AuxiliarySiren ==
+<code>EMV.AuxiliarySiren = 1</code>
+
+This defines the secondary siren driver used by the vehicle. The number references how the sirens are internally indexed. For a complete list of available sirens, please see the [[Siren Index]].
+
 == EMV.Color ==
 <code>EMV.Color = Color( 255, 255, 255 )</code>
 
