@@ -37,7 +37,10 @@ EMV.Props = {
 		Skin = 0,
 		Bodygroups = {
 			{ 1, 1 }
-		}	
+		},
+		SubMaterials = {
+			{ 1, "path/to/material" }
+		}
 	}
 }
 </pre>
