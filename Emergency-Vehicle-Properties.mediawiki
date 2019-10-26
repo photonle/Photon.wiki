@@ -22,6 +22,22 @@ To utilize a skin number, do:
 To use a skin without needing to create a skin index (recommended), do:
 <code>EMV.Skin = "my_skin_folder/skin_name"</code>
 
+== EMV.Liveries ==
+To add the livery option to your vehicle.
+
+The first table name is the name of the category. The name of the index is the name of the option
+
+<pre>
+EMV.Liveries = {
+    ["Police"] = {
+        ["Police"] = "models/supermighty/police",
+        ["LIVERY NAME"] = "path/to/skin",
+        ["LIVERY NAME"] = "path/to/skin",
+        ["LIVERY NAME"] = "path/to/skin"
+    },
+}
+</pre>
+
 == EMV.Props ==
 To add static props (decorative), add prop information in this table.
 
