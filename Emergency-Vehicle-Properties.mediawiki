@@ -25,7 +25,7 @@ To use a skin without needing to create a skin index (recommended), do:
 == EMV.Liveries ==
 To add the livery option to your vehicle.
 
-The first table name is the name of the category. The name of the index is the name of the option
+The first table name is the name of the category. The name of the index is the name of the option. The string is the path to your skin material.
 
 <pre>
 EMV.Liveries = {
