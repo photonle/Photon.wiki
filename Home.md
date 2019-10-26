@@ -3,7 +3,7 @@
 This Wiki is designed to serve as a reference for using, implementing, and developing your own Photon-compatible vehicles, sirens and components.
 
 ## Getting started
-- [What is Photon?](Photon Lighting Engine)
+- [What is Photon?](Photon-Lighting-Engine)
 - User's Guide to Photon
 - Installing Photon on a Multiplayer Server
 
