@@ -39,7 +39,7 @@ EMV.Props = {
 			{ 1, 1 }
 		},
 		SubMaterials = {
-			{ 1, "path/to/material" }
+			[1] = "path/to/material"
 		}
 	}
 }
@@ -62,6 +62,19 @@ The desired skin of the prop's model. The default skin is 0.
 
 === prop.Bodygroups ===
 A table full of key, value pairs that adjust the prop's bodygroups.
+
+=== prop.SubMaterials ===
+A table full of material overwrites. The number references the id of the material which should be overwritten. The string defines the path to the material.
+
+== EMV.SubMaterials ==
+<pre>
+EMV.SubMaterials = {
+		["26"] = "photon/override/blank",
+		["23"] = "photon/override/blank"
+}
+</pre>
+
+A table full of material overwrites. The number references the id of the material which should be overwritten. The string defines the path to the material.
 
 == EMV.Meta ==
 Tables in the "Meta" section are essentially templates that the light positions use. Supported properties are commonly added to support additional functionality.
