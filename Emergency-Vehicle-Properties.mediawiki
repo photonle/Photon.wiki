@@ -39,7 +39,7 @@ EMV.Props = {
 			{ 1, 1 }
 		},
 		SubMaterials = {
-			["1"] = "path/to/material"
+			["1"] = "photon/override/blank"
 		}
 	}
 }
