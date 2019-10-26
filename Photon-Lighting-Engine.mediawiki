@@ -8,11 +8,10 @@ The Photon Lighting Engine is a [http://garrysmod.com/ Garry's Mod] addon that e
 * Comprehensive light
 
 == Basic Lighting Features ==
-* Left/right turn indicators
+* Left/Right turn indicators & hazard lights
 * Brake lights
 * Reverse lights
 * Running lights
-* Hazard lights
 
 == Emergency Vehicle Features ==
 
@@ -38,28 +37,28 @@ The Photon Lighting Engine is a [http://garrysmod.com/ Garry's Mod] addon that e
 * The siren set/driver can be switched on any car using the in-game context menu
 
 === Access to Multiple Realistic Lightbars ===
-* [[Federal Signal Valor]]
-* [[Federal Signal Integrity]]
-* [[Federal Signal Vision SLR]]
-* [[Federal Signal Legend]]
-* [[Whelen Liberty]]
-* [[Whelen Justice]]
-* [[Whelen Legacy]]
+* [[Components#federal-signal-valor|Federal Signal Valor]]
+* [[Components#federal-signal-integrity|Federal Signal Integrity]]
+* [[Components#federal-signal-vision-slr|Federal Signal Vision SLR]]
+* [[Components#federal-signal-legend|Federal Signal Legend]]
+* [[Components#whelen-liberty-ii|Whelen Liberty II]]
+* [[Components#whelen-justice|Whelen Justice]]
+* [[Components#whelen-justice|Whelen Legacy]]
 
 === Create Custom Vehicles for a Server or Roleplay Group ===
-* All custom vehicles will appear in vehicle spawn menu
-* Customize and pre-set the bodygroups, skin, color, siren driver
-* Add or define any custom lightbars or other warning-light equipment
-* Add additional decorative props that spawn and remain with vehicle
-* Define and apply a skin without using up any of the vehicle's skin indexes (this also means your skin would work for all players regardless of other skins they have installed)
+* All custom vehicles will appear in vehicle spawn menu.
+* Customize and pre-set the bodygroups, skin, color, siren driver.
+* Add or define any custom lightbars or other warning-light equipment.
+* Add additional decorative props that spawn and remain with vehicle.
+* Define and apply a skin without using up any of the vehicle's skin indexes (this also means your skin would work for all players regardless of other skins they have installed).
 
 === Comprehensive Developer Features ===
-* Any car can be added from scratch
-* Every feature available by default or demonstration vehicles can be implemented
-* Ability to add your very own custom props if desired
-* Setup your vehicle to utilize custom props, pre-defined lightbars and bodygroups that seamlessly adjust through the in-game menu
+* Any car can be added from scratch.
+* Every feature available by default or demonstration vehicles can be implemented.
+* Ability to add your very own custom props if desired.
+* Setup your vehicle to utilize custom props, pre-defined lightbars and bodygroups that seamlessly adjust through the in-game menu.
 
 === Dynamic Customization on Certain Vehicles ===
-* Change siren to any available driver
-* Swap out pre-defined lightbars through an easy-to-use menu
-* Adjust bodygroups on supported vehicles and the lights will automatically adjust to any combination
+* Change siren to any available driver.
+* Swap out pre-defined lightbars through an easy-to-use menu.
+* Adjust bodygroups on supported vehicles and the lights will automatically adjust to any combination.
