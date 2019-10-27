@@ -7,9 +7,10 @@ If you, your addon, or your gamemode spawns vehicles without referencing the Veh
 I would strongly suggest you always spawn cars by referencing the Vehicles list. All the information needed to spawn the car correctly is held in that list, and at the very least, have it pull the VehicleTable when someone spawns a Photon car.
 
 To get a vehicle from that beloved table, all you need to do is:
-<code>
+
+```lua
 local _____carInfo = list.Get("Vehicles")["vehiclename"]
-</code>
+```
 
 I'm just kidding about the underscores. If you have underscores in front of your variables, then go fuck yourself. There's no way around that. You're just a jackass who has never coded in a professional environment. Try pulling that shit in the .NET industry and see how fast your ass gets kicked out.
 
@@ -18,12 +19,13 @@ I digress.
 For Photon, I personally (and urge others) to make the appearance name the same as the index name. As long as there aren't any quotes in the name it should index just fine. So to get the Photon vehicle info from the Vehicles list, just right-click>copy on the Sandbox menu over any Photon car, and that should work as a correct index.
 
 So for a quick snippet of what it might look like if you don't use the Vehicles list:
-<code>
+
+```lua
 local ent = ents.Create("prop_vehicle_jeep")
 -- all your entity setting up goes here
 if youWantThisAsAPhotonCar then
  ent.VehicleTable = list.Get("Vehicles")["photonnameyouwant"]
 end
 ent:Spawn()
-</code>
+```
 From there Photon should pick up on it and apply the correct modifications.
