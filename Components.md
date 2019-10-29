@@ -463,6 +463,38 @@ This page is designed to serve as a reference for all available default componen
 - **Notes**:
 
 
+## Whelen 600
+- **Type**: Exterior
+- **Colors**: 1 (White)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
+
+## Whelen 600 Red
+- **Type**: Exterior
+- **Colors**: 1 (Red)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
+
+## Whelen 600 Blue
+- **Type**: Exterior
+- **Colors**: 1 (Blue)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
+
+## Whelen 600 Amber
+- **Type**: Exterior
+- **Colors**: 1 (Amber)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
+
 ## Whelen 600 Mounted
 - **Type**: Exterior
 - **Colors**: None
@@ -622,6 +654,38 @@ This page is designed to serve as a reference for all available default componen
 - **Phases**: None
 - **Illumination**: T
 - **Notes**:
+
+## Whelen TIR6
+- **Type**: Exterior
+- **Colors**: 1 (White)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
+
+## Whelen TIR6 Red
+- **Type**: Exterior
+- **Colors**: 1 (Red)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
+
+## Whelen TIR6 Blue
+- **Type**: Exterior
+- **Colors**: 1 (Blue)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
+
+## Whelen TIR6 Amber
+- **Type**: Exterior
+- **Colors**: 1 (Amber)
+- **Auxiliary**: None
+- **Phases**: A, FDNY1, FDNY2, FDNY3
+- **Illumination**: None
+- **Notes**: Phase A is the alternate flash pattern to the default. FDNY1-3 phases are the same phase with delays to mimic FDNY apparatus.
 
 ## Whelen Ultra Freedom
 - **Type**: Lightbar
