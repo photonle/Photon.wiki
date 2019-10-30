@@ -310,6 +310,14 @@ This page is designed to serve as a reference for all available default componen
 - **Illumination**: T, F, L, R
 - **Notes**: Red Domes
 
+## Federal Signal MicroPulse
+- **Type**: Exterior
+- **Colors**: 2 (Blue, Red)
+- **Auxiliary**: None
+- **Phases**: A, B, A2, B2, S1, S2
+- **Illumination**: None
+- **Notes**: Phases S1 and S2 are split variants.
+
 ## Federal Signal Valor
 - **Type**: Lightbar
 - **Colors**: 2 (Red, Blue)
