@@ -420,7 +420,15 @@ This page is designed to serve as a reference for all available default componen
 - **Auxiliary**: C
 - **Phases**: None
 - **Illumination**: T, F
-- **Notes**: Can work on interior or exterior. Not recommended for vehicles with only one primary color
+- **Notes**: Can work on interior or exterior. Not recommended for vehicles with only one primary color.
+
+## Small Rear Interior Lightbar
+- **Type**: Interior
+- **Colors**: 3 (Blue, Red, Amber)
+- **Auxiliary**: None
+- **Phases**: A
+- **Illumination**: None
+- **Notes**: Designed as a rear-facing interior lightbar. Smaller version of the TDM Rear Interior Lightbar.
 
 ## SoundOff Intersector
 - **Type**: Exterior
