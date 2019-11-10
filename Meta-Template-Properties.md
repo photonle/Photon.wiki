@@ -28,12 +28,12 @@ A value of `AngleOffset = -90` will face the lights forward while `AngleOffset =
 #### Rotating Lights
 To make the light rotate (along the yaw axis), you can set `AngleOffset = "R"`.
 
-### `Meta.MultiEmit`
+### `Meta.EmitArray`
 
 ***
 
 ```lua
-	MultiEmit = {
+	EmitArray = {
 		Vector(-1, 0, 0),
 		Vector(0, 0, 0),
 		Vector(1, 0, 0)
