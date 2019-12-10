@@ -726,3 +726,27 @@ This page is designed to serve as a reference for all available default componen
 - **Phases**: None
 - **Illumination**: None
 - **Notes**:
+
+## Whelen Ion
+- **Type**: Exterior
+- **Colors**: 1 (White)
+- **Auxiliary**: None
+- **Phases**: A, B, CA, CHPA, CHPB, NYPDA, NYPDB
+- **Illumination**: None
+- **Notes**:
+
+## Whelen Spitfire
+- **Type**: Interior
+- **Colors**: 2 (Red, Blue)
+- **Auxiliary**: None
+- **Phases**: A,B
+- **Illumination**: None
+- **Notes**: Half of the lighthead is used per color
+
+## Whelen Spitfire
+- **Type**: Interior
+- **Colors**: 2 (Red, Blue)
+- **Auxiliary**: None
+- **Phases**: None
+- **Illumination**: None
+- **Notes**: Half of the lighthead is used per color
