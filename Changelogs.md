@@ -53,13 +53,13 @@ Release Date: August 2015
 ### Auto Components
 * Added Auto-components
   * Lighting equipment comes with standard with Photon
-    * [Whelen Liberty](../Components#whelen-liberty-sx)
-    * [Whelen Legacy](./../Components#whelen-legacy)
-    * [Whelen Justice](./../Components#whelen-justice)
-    * [Federal Signal Integrity](./../Components#federal-signal-integrity)
-    * [Federal Signal Valor](./../Components#federal-signal-valor)
-    * [Federal Signal Vision SLR](./../Components#federal-signal-vision-slr)
-    * [Federal Signal Legend](./../Components#federal-signal-legend)
+    * [Whelen Liberty](Components#whelen-liberty-sx)
+    * [Whelen Legacy](Components#whelen-legacy)
+    * [Whelen Justice](Components#whelen-justice)
+    * [Federal Signal Integrity](Components#federal-signal-integrity)
+    * [Federal Signal Valor](Components#federal-signal-valor)
+    * [Federal Signal Vision SLR](Components#federal-signal-vision-slr)
+    * [Federal Signal Legend](Components#federal-signal-legend)
   * Light colors, positions and patterns are completely automatic
     * Lightbars must be manually assigned patterns (each includes a minimum of three light modes and applicable ones come with traffic advisory capabilities)
   * Define the auto-component, position, angle and scale, every other property is handled automatically
