@@ -86,6 +86,67 @@ Release Date: August 2015
 * Specify a texture to use as the vehicle skin that is not affected by the player's used skin indexes
   * This means Photon cars can be released with a skin file that will always work and will not rely on whether the player has conflicting skins for those indexes or not
 
+## Aurora
+Release Date: August 2015
+
+### Fixes
+* A few more debug windows and mitigations of error spam.
+
+### Rendering Effects
+* A new effects layer was added to light rendering. This expands on anamorphic lens flare effects and can be toggled on or off if desired. Performance impact is relatively little, disabling the effects may yield 0-5 additional FPS.
+
+### Performance Enhancements
+* Further work was done to optimize render calculations. Users may see a 5-15% increase in FPS while Photon is active. The most notable changes will be with vehicles released after June 2015, while vehicles before will likely see little to no difference.
+
+### Additions
+#### Unit Numbers
+Starting with the Chevrolet Tahoe Police Pursuit Vehicle, the Unit Number system is a pilot program to test an optional custom unit numbers feature on supported vehicles. Unit numbers are three character alphanumeric strings that appear on the top and sides of vehicles, and are fully customizable by the vehicle's driver. The numbers are designed to appear for all clients and help users on multiplayer servers better identify the individual drivers of other supported emergency vehicles.
+
+The unit numbers rely on central generation server to feed clients specific configurations. In order to effectively test the viability of the operation, the unit numbers are deliberately not applied at spawn or until the user explicitly sets their unit number and readjusts their livery through the context menu.
+
+#### Sirens
+* Code 3
+  * H2 Covert
+  * Xcel
+  * Banshee
+  * Motorcycle 3955
+  * RLS (technically different but virtually indistinguishable from the Mastercom B)
+  * Sprinter
+* Federal Signal
+  * PA500
+  * PA640
+  * PA300
+* Feniex Industries
+  * Storm Pro
+  * SoundOff Signal
+  * nFORCE 400
+* European (countries are labeled in their respective native/official languages, you can identify countries using the international code)
+  * Switzerland (CH)
+  * Finland (FI)
+  * Sweden (SE)
+  * Norway (NO)
+  * Austria (AT)
+    * Police
+    * Fire
+    * Ambulance
+    * DIN (some German acronym?)
+  * Others
+    * SQ Zone (Montreal)
+    * California Highway Patrol (from the work of the beloved Polecat324)
+
+#### Auto Components
+* Standard dome light (as requested by TheSenDest)
+  * Amber, Blue, Red and Green
+* Federal Signal Arjent
+  * Made famous for its use in the Los Angeles Police Department
+* TheDanishMaster Prop
+  * Pushbar with LEDs
+  * Tomar 200S
+  * Viper single and dual
+
+#### Alert Mode
+Based on the behavior of the Whelen WeCan/CenCom amplifier system, activating the manual siren (default T) while the lights and sirens are activated will engage an "alert" pattern on supported components. This typically entails a rapid wigwag pattern on the lighting components for the duration of the press, along with the higher-priority tone based on the changes in Update 35.
+
 ## Update Boulder
 Release Date: December 2015
 
