@@ -53,7 +53,7 @@ Release Date: August 2015
 ### Auto Components
 * Added Auto-components
   * Lighting equipment comes with standard with Photon
-    * [Whelen Liberty](./../Components#whelen-liberty-sx)
+    * [Whelen Liberty](../Components#whelen-liberty-sx)
     * [Whelen Legacy](./../Components#whelen-legacy)
     * [Whelen Justice](./../Components#whelen-justice)
     * [Federal Signal Integrity](./../Components#federal-signal-integrity)
