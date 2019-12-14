@@ -1,0 +1,58 @@
+Photon owes its success to the hard work of dozens of fantastic people in both Garry's Mod and the collective community of emergency vehicle interests.
+
+== Inspiration ==
+Inspiration completely and absolutely belongs to the Grand Theft Auto IV mod [http://www.lcpdfr.com/files/file/2985-emergency-lighting-system-iv/ ELS] by Lt. Caine and Luxart. 
+
+== Sirens ==
+* Created by [http://www.fedsig.com/ Federal Signal Unitrol]
+** Federal Signal 80K
+** Federal Signal 650
+** Federal Signal MS4000
+** Federal Signal Omega 90
+** Federal Signal SmartSiren
+** Federal Signal SmartSiren Rumbler (edited version of Smart Siren)
+** Federal Signal TouchMaster
+** Federal Signal EQ2B
+** Federal Signal PA 300
+
+* Created by [http://code3pse.com/ Code 3 Public Safety Equipment]
+
+* Provided by [http://steamcommunity.com/id/xXSuperMightyXx Super Mighty]
+** GTA V Sirens
+** Dominator Sirens
+
+* California Highway Patrol Siren by [https://www.youtube.com/channel/UC3z5qYUmU-2Fj2y97Wrp41A Polecat324]
+* Whelen CenCom [https://www.lcpdfr.com/files/file/5722-whelen-cencom-siren/ flyer2359]
+* Whelen Gamma [https://www.youtube.com/channel/UCvZmvhAFxcB1w3fJrN2rwGw theReal NBK71 (awesomeburodude)]
+* Whelen Alpha [https://www.lcpdfr.com/files/file/3660-whelen-alpha-siren/ RascarDK]
+* Whelen CenCom UK Dave AKA DoubleDoppler [https://www.youtube.com/user/TheDoubledoppler]
+* French Sirens provided by [http://facepunch.com/member.php?u=392237 Corentin196]
+* German Sirens provided by [http://facepunch.com/member.php?u=691072 MCFreakKuh]
+
+== Lightbar Models ==
+
+=== Federal Signal ===
+* Valor - RoegonTV
+* Integrity - RoegonTV
+* Vision SLR - Bxbugs123
+* Legend - KevinDV
+
+=== Whelen ===
+* Liberty - KevinDV
+* Justice - Bxbugs123
+* Legacy - Bxbugs123
+* Freedom - hlsavior, EVI
+
+== Notable Contributors ==
+These are some people who have personally helped out with Photon and contributed a great deal to the Photon community.
+
+* [http://steamcommunity.com/id/xXSuperMightyXx Super Mighty]
+* [http://steamcommunity.com/id/senur/ TheSenDest]
+* [http://steamcommunity.com/id/shadowzack Shadowzack]
+* [http://steamcommunity.com/profiles/76561198080131369/ Mohamed McGyver]
+* [http://steamcommunity.com/id/jeezymang Jeezy]
+
+== Clarification ==
+Excepting sirens provided by other users, absolutely nothing in the mod is "copied and pasted" from anywhere as has been occasionally allegated. Everything is edited and ported, whether it be models or siren tones. Some things are easier to port than others. Despite this, because Photon is an open-source endeavor, including assets made by talented people is for the greater good of the Garry's Mod community and poses absolutely no personal benefit. 
+
+Absolutely all associated costs with Photon are paid out-of-pocket as to support community collaboration and fairly respect intellectual property and the respective copyrights of companies such as Whelen Engineering and Federal Signal. Photon's source being subject to a non-commercial agreement assures that all potential modifications also respect copyright.
