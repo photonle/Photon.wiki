@@ -20,6 +20,6 @@ Check out the [Component Library](Components)
 - How do I...
 
 ## Other
-- [Changelog](Changelog)
+- [Changelogs](Changelogs)
 - [Credits](Credits)
 - [Copyright Disclaimer](Copyright)
