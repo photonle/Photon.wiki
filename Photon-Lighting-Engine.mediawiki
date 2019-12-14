@@ -1,5 +1,22 @@
 The Photon Lighting Engine is a [http://garrysmod.com/ Garry's Mod] addon that enables advanced emergency vehicle functionality to compatible vehicles, along-side simple universal lighting and indicators for all supported vehicles.
 
+== About ==
+Photon is designed to add vehicle lighting and emergency vehicle functionality to vehicles in Garry's Mod, and was the first published addon to allow emergency vehicle lighting in Garry's Mod.
+
+Its primarily made to mimic the equipment, emergency lights, and sirens found on emergency vehicles, and enable interested users in adding functionality to vehicles of their own.
+
+Photon utilizes various traditional techniques to imitate how light appears through camera lenses. Effects such as bloom, glare, flares and artifacts are calculated by Photon independently of Source lighting.
+
+Much of the lighting in Photon bypasses the traditional Source engine, so visual appearance of the effects are unique to Photon. Viewing angles, ambient light and position are placed through various equations to dynamically calculate the brightness of individual lights. As a result, Photon is generally more resource intensive than other lighting addons.
+
+The overall effect is largely inspired by a mod for [http://www.rockstargames.com/IV/ Grand Theft Auto IV] called [https://www.lcpdfr.com/files/file/2985-emergency-lighting-system/ ELS], developed by Luxart. However, due to engine limitations, Photon works in an entirely different fashion.
+
+== Development ==
+Photon is made by a single developer, [[Schmal]], as a hobby.
+
+Vehicle support and features are largely driven to respond to uses in the community and to test experimental techniques. 
+
+Most vehicles are made internally as to add necessary assets and ensure quality, however certain parts of third party vehicles are sometimes imported to save time.
 
 == Lighting Engine Features ==
 * Realistic light brightness and color behavior
@@ -62,3 +79,30 @@ The Photon Lighting Engine is a [http://garrysmod.com/ Garry's Mod] addon that e
 * Change siren to any available driver.
 * Swap out pre-defined lightbars through an easy-to-use menu.
 * Adjust bodygroups on supported vehicles and the lights will automatically adjust to any combination.
+
+=== Sirens ===
+The sirens found in Photon are taken from a wide range of sources including vendor websites, [https://www.lcpdfr.com/ LCPD:FR] mod imports, and user submissions. Sirens are used on the condition of public access and non-commercial usage, and encompass tones from several companies and nations.
+
+== History ==
+The code for Photon began in August 2013 as part of a proprietary gamemode for the [[Noobonic Plague]] server dubbed ''Liberty''.
+
+=== Emergency Vehicle Upgrade ===
+To complement an defunct mod called ''Vehicle Upgrade'', which added passenger seating and limited headlight support, ''Emergency Vehicle Upgrade'' was coined as a system to add basic emergency lighting.
+
+The programming was considered highly experimental and was plagued with rendering bugs. Development was sporadic until March 2014, when implementation to Noobonic Plague's legacy [[DarkRP]] gamemode was considered. A YouTube video was released demonstrating the lighting capabilities and siren on a [[SentryGunMan]] [[Koenigsegg CCX]].
+
+=== Noobonic Plague Implementation ===
+
+Car support was limited and exclusive to police vehicles. In May 2014, the Emergency Vehicle Upgrade mod was released on Noobonic Plague, offering lighting on the [[SGM]] [[Ford Taurus]], SGM [[Crown Victoria]], SGM [[Ford Explorer]], and SGM [[CCX]]. The support for the [[LoneWolfie]] [[Chevrolet Impala]] was added in June 2014 and subsequently demonstrated in a YouTube video.
+
+The Impala support was never ultimately added to Noobonic Plague and further development ceased following [[Schmal]] moving.
+
+=== Release as Photon ===
+
+After consistent requests on existing demo videos, progress restarted in September 2014. Most the internal code structure was scrapped and redone to support multiple third-party vehicles.
+
+In November 2014 the name was changed from Emergency Vehicle Upgrade to Photon, an allusion to the [http://en.wikipedia.org/wiki/Photon photon], the elementary particle of light. Videos demonstrating the NYPD Impala were released as teasers to the unknown release.
+
+In the same time, experimental support for vehicle running and brake lights were tested.
+
+On November 17, 2014, Photon was released on Workshop along with a Seattle Police Taurus and NYPD Impala set. For the latter days in its first week, it became the most popular Garry's Mod Workshop addon.
