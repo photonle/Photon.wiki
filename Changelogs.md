@@ -85,3 +85,83 @@ Release Date: August 2015
 ### Index-free skinning.
 * Specify a texture to use as the vehicle skin that is not affected by the player's used skin indexes
   * This means Photon cars can be released with a skin file that will always work and will not rely on whether the player has conflicting skins for those indexes or not
+
+## Update Boulder
+Release Date: December 2015
+
+### Fixes
+* Illumination lights no longer show with frozen warning lights
+* Bugs relating to having regular lighting mode disabled
+* Error spam relating to alert mode
+* Fixed problem that prevented the TDM Crown Victoria traffic advisor from displaying properly
+* Fixed bugs that would occasionally cause all regular vehicle lights to quit working
+* Fixed errors that could appear if a player entered a vehicle too quickly after spawning
+
+### Improvements
+* New CHP wail tone
+* New GUI sounds
+* Revamped Federal Signal Vision SLR model
+* Each auto-component has been updated with:
+** Cruise lights
+** Left/right alley and flood lights
+* Players are no longer required to be driving vehicles in order to adjust equipment and liveries.
+** Photon now uses a `Photon.CanPlayerModify( player, entity )` hook. Returning false when the hook is called will block the attempted modification. This is recommended for servers with custom ownership setups and those that need stricter control for roleplay purposes.
+
+### Additions
+
+#### Client Settings
+* Binds can now be reset back to default
+* Toggle added for dynamic lighting (disabled by default)
+* Bloom-modifier slider, affects intensity of all lights
+  * Was primarily added combat issues with excessive bloom on certain HDR maps
+
+#### Auto Components
+* Code 3 RX2700
+  * R/B, B, R and R/B multi-colored options added
+* Whelen Ultra Freedom
+* Whelen Liberty II
+  * Includes a trio red-blue and California Highway Patrol one
+* Whelen Ion
+  * Variants for single, split and trio lightheads
+* TDM's Tomar 200S lightstick (large)
+* Whelen CenCom control panel
+  * Can be added in as any other auto component
+  * Automatically configured to light LEDs based on the vehicle's configuration (illumination, cruise, auxiliary, etc.)
+
+#### Sirens
+* Whelen Gamma
+  * Includes experimental wind-up and down manual siren
+* A special siren for the season
+* Photon now supports a secondary siren that will sound with the primary. It has been setup to play a complementary tone (when possible) to the primary siren. Enable it by selecting from the Siren Model context menu.
+
+#### Configurations
+Starting with the new 2016 Ford Police Interceptor Utility, certain vehicles will support creating and saving customization configurations to the vehicle to apply at any point.
+
+For example: a player can create a vehicle with a desired livery, siren and lighting configuration, then apply that configuration to any vehicle to save time in selecting equipment and appearance.
+
+To use, simply open the Photon utilities menu (where the settings are) and open the configurations tab. Please note that you must be driving the vehicle upon copying or saving configuration data.
+
+#### Radar
+Use by pressing the O key
+
+This is an experimental feature somewhat limited in functionality while it undergoes testing. Holding the dedicated radar key (default is O) will display a radar GUI based on the Stalker Dual vehicle radar.
+
+##### How to Use
+* The green Patrol screen will display your current speed
+* The orange Target screen will always display the closest vehicle in the radar's view
+* The red Fast screen will display the speed of the fastest vehicle when two or more vehicles are within the radar's view
+
+##### Notes
+* The speed readout is not validated by the server, so the client may register a different speed than the server (the server should always be considered correct).
+  * It is not recommended to rely on the radar for serious roleplay scenarios
+* The speed measuring process can be resource intensive, so it is not recommended to leave the radar active constantly, however performance issues are localized entirely to the client with the radar
+
+#### AirEL Unit Number Platform.
+The AirEL system is based entirely on the new Federal Signal AirEL. As of Update Boulder, the only supported vehicle is the new Police Interceptor. The AirEL will display the user's unit number where affixed. If the vehicle has illumination, auxiliary or primary warning lights activated, the number will glow.
+
+The system supports all skins and will work on any vehicles derived from the parent Interceptor.
+
+#### Component Editor
+**WARNING: THIS IS LIKELY TO CAUSE MAJOR ERRORS OR STABILITIES, PLEASE USE AT YOUR OWN RISK**
+
+The component editor allows players (in singleplayer only) to adjust the size, position, phases and colors of individual light components. As of this update it has no usable purpose, however it can be used for one-time sessions and for placement of automatic components. You can access it within the Photon utilities menu.
