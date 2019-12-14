@@ -52,7 +52,7 @@ These are some people who have personally helped out with Photon and contributed
 * [http://steamcommunity.com/profiles/76561198080131369/ Mohamed McGyver]
 * [http://steamcommunity.com/id/jeezymang Jeezy]
 * [https://steamcommunity.com/id/DocInternet Doctor Internet]
-
+* [https://steamcommunity.com/id/officialsgm/ SGM]
 == Clarification ==
 Excepting sirens provided by other users, absolutely nothing in the mod is "copied and pasted" from anywhere as has been occasionally allegated. Everything is edited and ported, whether it be models or siren tones. Some things are easier to port than others. Despite this, because Photon is an open-source endeavor, including assets made by talented people is for the greater good of the Garry's Mod community and poses absolutely no personal benefit. 
 
