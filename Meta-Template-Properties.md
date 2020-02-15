@@ -95,3 +95,17 @@ For example, multiple `SourceOnly` lights can be used for individual LEDs that o
 Speed = 10
 ```
 Only applies to rotating lights (when `AngleOffset = "R"`). Affects how fast the lights rotate. The actual number is arbitrary has no defined unit-of-measure.
+
+### `Meta.SubmatID`
+***
+```lua
+SubmatID = 27
+```
+Sets the submaterial to be changed.
+
+### `Meta.SubmatID`
+***
+```lua
+SubmatMaterial = "sentry/13fpis/lights_on"
+```
+The path to the new material
