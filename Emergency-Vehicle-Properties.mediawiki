@@ -38,6 +38,11 @@ EMV.Liveries = {
 }
 </pre>
 
+== EMV.RadarDisabled ==
+<code>EMV.RadarDisabled = true</code>
+
+This disables the use of the radar for the vehicle. Useful if you want to make emergency vehicles which are not used for policing.
+
 == EMV.Props ==
 To add static props (decorative), add prop information in this table.
 
