@@ -56,6 +56,7 @@ EMV.Props = {
 		Ang = Angle( 0, 0, 0 ),
 		Scale = 1,
 		Skin = 0,
+		Color = Color(255, 255, 255),
 		Bodygroups = {
 			{ 1, 1 }
 		},
@@ -80,6 +81,9 @@ A float that scales the prop in all directions. Using 1 means the prop is at 100
 
 === prop.Skin ===
 The desired skin of the prop's model. The default skin is 0.
+
+=== prop.Color ===
+The desired color of the prop's model. The default color is Color(255, 255, 255).
 
 === prop.Bodygroups ===
 A table full of key, value pairs that adjust the prop's bodygroups.
