@@ -56,10 +56,10 @@ EMV.Props = {
 		Ang = Angle( 0, 0, 0 ),
 		Scale = 1,
 		Skin = 0,
-		Color = Color(255, 255, 255),
 		Bodygroups = {
 			{ 1, 1 }
 		},
+		Color = Color(255, 255, 255),
 		SubMaterials = {
 			["1"] = "photon/override/blank"
 		}
@@ -82,14 +82,16 @@ A float that scales the prop in all directions. Using 1 means the prop is at 100
 === prop.Skin ===
 The desired skin of the prop's model. The default skin is 0.
 
-=== prop.Color ===
-The desired color of the prop's model. The default color is Color(255, 255, 255).
-
 === prop.Bodygroups ===
 A table full of key, value pairs that adjust the prop's bodygroups.
 
+=== prop.Color ===
+The desired color of the prop's model. The default color is Color(255, 255, 255).
+This property is optional and does not have to be defined in the code.
+
 === prop.SubMaterials ===
 A table full of material overwrites. The number references the id of the material which should be overwritten. The string defines the path to the material.
+This property is optional and does not have to be defined in the code.
 
 == EMV.SubMaterials ==
 <pre>
