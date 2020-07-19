@@ -1,12 +1,21 @@
 This page is all about how to make a custom component for Photon Lighting Engine.
 This is a detailed word for word page, with code examples for those who aren't visual learners. 
-For those who are visual learners, there is a [Video Guide](https://www.youtube.com/watch?v=wDfnP578Ceo )by **Schmal**. 
+For those who are visual learners, there is a [Video Guide](https://www.youtube.com/watch?v=wDfnP578Ceo ) by **Schmal**. 
 
 This approach is an additional "helper" feature, for those who didn't quite fully understand the Video Guide by Schmal or wants to double-check their code versus a finished product.
 
 ### Things that will be discussed
 
 <pre>
+File Path
+COMPONENT.Model
+COMPONENT.NotLegacy
+COMPONENT.Skin
+COMPONENT.Category
+COMPONENT.Bodygroups
+COMPONENT.ColorInput
+COMPONENT.UsePhases
+COMPONENT.DefaultColors
 COMPONENT.Meta
 COMPONENT.Positions
 COMPONENT.Sections
@@ -14,5 +23,26 @@ COMPONENT.Patterns
 COMPONENT.TrafficDisconnect
 COMPONENT.Modes
 </pre>
+
+***
+
+### File Path
+Expanding onto Schmal's first video, you'll already have a file path directory setup in your addons folder,
+For example; "Tutorial\lua\autorun\"File.Lua", we need to expand onto this to enable custom components to be detected by photon.
+For example; "`Tutorial\lua\autorun\photon\library\auto`, you'll then place another .lua within the last folder.
+Please remember, that the file name for your component needs to be **ORIGINAL ** and **unique** AS well as the component name within the file as the local name. An example would be;
+`local name = "Your name "what component is" `
+I prefer doing things such as `Lilys F-550 M9` ~ This tells you that it belongs to a F-550 and it's an M9. However, you're free to make the component local name whatever you'd like, as long as it is unique and original.
+
+### COMPONENT.Model
+This is what model will appear when you place the component into your .lua, so for example 
+`models/noble/whelen_m9/whelen_m9.mdl`, the model that appears will be Noble's Whelen M9.
+
+### COMPONENT.NotLegacy
+This is an internal checking based on the rotation of the lights, this is best to leave this check marked as;
+COMPONENT.NotLegacy = true
+
+### COMPONENT.Skin
+This is if the prop selected has multiple skins it enables you to change it. For example some props might be Skin 0 = Clear glass, where Skin 1 = Red / Blue Glass. This just enables you to change the skin.
 
 
