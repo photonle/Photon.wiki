@@ -29,10 +29,11 @@ COMPONENT.Modes
 ### File Path
 Expanding onto Schmal's first video, you'll already have a file path directory setup in your addons folder,
 For example; "Tutorial\lua\autorun\"File.Lua", we need to expand onto this to enable custom components to be detected by photon.
+
 For example; "`Tutorial\lua\autorun\photon\library\auto`, you'll then place another .lua within the last folder.
-Please remember, that the file name for your component needs to be **ORIGINAL ** and **unique** AS well as the component name within the file as the local name. An example would be;
+Please remember, that the file name for your component needs to be **ORIGINAL** and **unique** AS well as the component name within the file as the local name. An example would be;
 `local name = "Your name "what component is" `
-I prefer doing things such as `Lilys F-550 M9` ~ This tells you that it belongs to a F-550 and it's an M9. However, you're free to make the component local name whatever you'd like, as long as it is unique and original.
+I prefer doing things such as `Lilys F-550 M9` ~ This tells you that it belongs to an F-550 and it's an M9. However, you're free to make the component local name whatever you'd like, as long as it is unique and original.
 
 ### COMPONENT.Model
 This is what model will appear when you place the component into your .lua, so for example 
