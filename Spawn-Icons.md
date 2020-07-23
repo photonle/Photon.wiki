@@ -26,6 +26,8 @@ The first thing we need to do with the photo is to make it square, to do this we
 **1.** Click the selection tool in the toolbox  
 **2.**   
 
+This section needs to be improved. [Here is a link to some random dudes blog. ](https://chrismenardtraining.com/post/crop-picture-specific-size)
+
 After we’ve made the photo square we need to resize it. The next step will require that the picture is one of a few set sizes and for this purpuse we will create a file that is exactly 512x512 px. 
 
 **1.**   
