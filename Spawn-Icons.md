@@ -1,5 +1,3 @@
-Jooiiee wants to write a guide here but not sure if allowed. 
-
 # How to create a spawn icon for your Photon vehicle
 
 This instruction will discribe how to create a spawn icon for your photon vehicle. This instruction only goes over the most basic steps and most basic settings, there are a lot of other things that can be done, mainly with the original image, but this guide will not go in to that at depth. 
