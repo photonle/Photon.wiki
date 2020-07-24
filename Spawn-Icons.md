@@ -6,7 +6,7 @@ Feel free to explore photo editing guides online or photography guides to improv
 
 ## Step 1 – Take your screenshot 
 
-The first step is to start with a good photo, this should idealy be a screenshot of your photon vehicle with a clear background. Observer how spawn icons for other vehicles that you like look and try to imitate that. Also observer how small the spawn icons are in your game, keep this in mind when taking the screenshot. 
+The first step is to start with a good photo, this should idealy be a screenshot of your photon vehicle with a clear background. Observe how spawn icons for other vehicles that you like look and try to imitate that. Also observe how small the spawn icons are in your game, keep this in mind when taking the screenshot. 
 
 Spawn icons are always exact squares, but there is also text added to the bottom, this is something you have to keep in mind when taking the picture, especially if you use a widescreen monitor, try to imagine a square box around your vehicle and some space below it for text when you take your screenshot. 
 
@@ -54,13 +54,13 @@ Images that are used in the source engine that garrys mod runs on use a special 
 
 ![After import](https://user-images.githubusercontent.com/2373478/88329809-ca070680-cd2a-11ea-9c7e-1b23d96a63af.jpg)
 
-**4.** Save the finished VTF file. Make sure that you give it a name that’s easy to recognize, unique and does not include special characters or spaces. An example would be jooiiees_super_cool_adminwagon.vtf. Save it in a good spot until later.  
+**4.** Save the finished VTF file. Make sure that you give it a name that’s easy to recognize, unique and does not include special characters or spaces. An example would be ``jooiiees_super_cool_adminwagon.vtf``. Save it in a good spot until later.  
 
 ## Step 4 – Create a VMT file
 
 VMT files are in a nutshell used to tell the game what files to look for where, the VMT file will contain information about your car and where the game can find your VTF file containing the spawn icon. The creation of the VMT file is very important and you have to create it exactly as described, if not the game will not find your spawn icon. 
 
-**1.** Create a blank text file that has the same filename as your vehicle name, for example if my vehicle is called jooiiees adminwagon the file shoulde be called jooiiees adminwagon.vmt. When creating this file, spaces are allowed but certain special characters are not allowed in filenamed, eg ’ and should be avoided in your name. The name of the vehicle can be found in the lua file for the vehicle, look for the string local VehicleName near the top of the file and use the name that’s between the quotes.  
+**1.** Create a blank text file that has the same filename as your vehicle name, for example if my vehicle is called jooiiees adminwagon the file shoulde be called ``jooiiees adminwagon.vmt``. When creating this file, spaces are allowed but certain special characters are not allowed in filenamed, eg ’ and should be avoided in your name. The name of the vehicle can be found in the lua file for the vehicle, look for the string local VehicleName near the top of the file and use the name that’s between the quotes.  
 
 **2.** Edit the VMT file and paste the code below in your file. Only update the last part of the path, we will put everything in the right place after that.  
 
