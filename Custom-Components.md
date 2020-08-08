@@ -35,7 +35,7 @@ Please remember, that the file name for your component needs to be **ORIGINAL** 
 AS well as the component name within the file as the local name. An example would be;
 `local name = "Your name "what component is" `
 
-I prefer doing things such as `Lilys F-550 M9` ~ This tells you that it was created by Lily and belongs to an F-550 and it's an M9. However, you're free to make the component local name whatever you'd like, as long as it is unique and original.
+I prefer doing things such as `Lilys M9` ~ This tells you that it was created by Lily and it's an M9. However, you're free to make the component local name whatever you'd like, as long as it is unique and original.
 
 ### COMPONENT.Model
 This is what model will appear when you place the component into your .lua, so for example 
