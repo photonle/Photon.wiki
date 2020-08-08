@@ -48,4 +48,26 @@ COMPONENT.NotLegacy = true
 ### COMPONENT.Skin
 This is if the prop selected has multiple skins it enables you to change it. For example some props might be Skin 0 = Clear glass, where Skin 1 = Red / Blue Glass. This just enables you to change the skin.
 
+### COMPONENT.Category
 
+| Offical Categories|
+| --- |
+| Hidden | 
+| Equipment |
+| Interior |
+| Exterior  |
+| Auxiliary  |
+| Lightbar |
+
+What does this mean? Well, these are only actually relevant if you use the In-game express editor, Photon will automatically place your component under that category. It also means if you later look back at your code or someone else does, they can see where it belongs on a vehicle.
+
+### COMPONENT.Bodygroups
+This is if the prop selected has multiple body groups it enables you to change it. For example, some props might have a body group to enable you to change the colour of the class for example clear glass,  Red / Blue Glass, etc. This just enables you to change the skin.
+
+### COMPONENT.ColorInput
+This is what enables a user to change the colour of the lightbar/component light by using;
+Color1 = "BLUE",
+Color2 = "RED"
+But unfortunately, this line isn't actually used and is untouched by anything. In theory, it would work as I have described above.
+
+### COMPONENT.UsePhases
