@@ -40,6 +40,7 @@ I prefer doing things such as `Lilys F-550 M9` ~ This tells you that it was crea
 ### COMPONENT.Model
 This is what model will appear when you place the component into your .lua, so for example 
 `models/noble/whelen_m9/whelen_m9.mdl`, the model that appears will be Noble's Whelen M9.
+However, you can straight remove this line if you want the component to have no model, which for example is good for headlights or taillights that don't rely on a model. 
 
 ### COMPONENT.NotLegacy
 This is an internal checking based on the rotation of the lights, this is best to leave this check marked as;
