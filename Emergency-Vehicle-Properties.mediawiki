@@ -77,7 +77,10 @@ A vector that defines the local position to the vehicle you're attaching to.
 An angle that defines the local angle to the vehicle you're attaching to.
 
 === prop.Scale ===
-A float that scales the prop in all directions. Using 1 means the prop is at 100%, or default size.
+A float that scales the prop in all directions. Using 1 means the prop is at 100%, or default size. Scale can also be a vector. 
+<pre>
+Scale = Vector(1, 2, 1.5),
+</pre>
 
 === prop.Skin ===
 The desired skin of the prop's model. The default skin is 0.
@@ -92,6 +95,13 @@ This property is optional and does not have to be defined in the code.
 === prop.SubMaterials ===
 A table full of material overwrites. The number references the id of the material which should be overwritten. The string defines the path to the material.
 This property is optional and does not have to be defined in the code.
+
+=== prop.Material ===
+This option allows you to overwrite the entire props material. Replace the path with the material of choice. 
+<pre>
+Material = "photon/override/blank"
+</pre>
+
 
 == EMV.SubMaterials ==
 <pre>
