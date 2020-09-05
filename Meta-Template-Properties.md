@@ -41,7 +41,7 @@ To make the light rotate (along the yaw axis), you can set `AngleOffset = "R"`.
 ```
 **EXAMPLE** Renders a row of three lights, separated by 1 point.
 
-On longer sprites, `MultiEmit` renders multiple lights operated as one. This generally offers a better appearance than `WMult` without the complexity of defining more individual lights.
+On longer sprites, `EmitArray` renders multiple lights operated as one. This generally offers a better appearance than `WMult` without the complexity of defining more individual lights.
 
 ### `Meta.W`
 ***
