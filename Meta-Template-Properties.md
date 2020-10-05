@@ -103,7 +103,7 @@ SubmatID = 27
 ```
 Sets the submaterial to be changed.
 
-### `Meta.SubmatID`
+### `Meta.SubmatMaterial`
 ***
 ```lua
 SubmatMaterial = "sentry/13fpis/lights_on"
