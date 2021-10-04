@@ -6,7 +6,7 @@ Photon previously relied on a large public table with numeric keys to store and 
 ## Adding a Custom Siren 
 ### Sound Files 
 First of all, you should have your siren files ready. There are important requirements that you need to consider.
-* Your sound files have to be supported by the game. To check if your files are supported, check [the list of supported sound formats](https://gmod-games.thouvest.ovh/documents/sound_supported_formats.htm). (Original website seems to be down. Try using the [WaybackMachine](http://web.archive.org/web/20170808001918/https://gmod-games.thouvest.ovh/documents/sound_supported_formats.htm)).
+* Your sound files have to be supported by the game. To check if your files are supported, check [the list of supported sound formats](https://gmod-games.thouvest.ovh/documents/sound_supported_formats.htm). (If the website is down try using the [WaybackMachine](http://web.archive.org/web/20170808001918/https://gmod-games.thouvest.ovh/documents/sound_supported_formats.htm)).
 * Your sound files should contain loop points. There are free tools in the internet like [Wavosaur](https://www.wavosaur.com/) which will let you create them.
 If you have considered all this, then you can proceed with the next step.
 
