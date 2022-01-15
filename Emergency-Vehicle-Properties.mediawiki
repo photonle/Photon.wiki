@@ -43,6 +43,32 @@ EMV.Liveries = {
 }
 </pre>
 
+== EMV.Selections ==
+To add multiple props and components configuration among which you can choose in game.
+
+The Name is the name that will be displayed in the contextual menu. The name inside the option = {} is the name that will be displayed under the main option name that you set before. the numbers inside Auto = {} are the indexes of the components you will make appear with this option and the numbers in Props = {} are the indexes of the props you will make appear with this option.
+
+<pre>
+EMV.Selections = {
+    {
+        Name = "Name of the first option",
+        Options = {
+            { Name = "First Possible Option", Auto = { 1,4,5 }},
+            { Name = "Second Possible Option", Auto = { 2,3,4,5 }, Props = { 5 }},
+            { Name = "Third Possible Option" },
+        },
+    },
+    {
+        Name = "Name of the second option",
+        Options = {
+            { Name = "First Possible Option", Props = { 1,2 }},
+            { Name = "Second Possible Option", Props = { 3 }},
+            { Name = "Third Possible Option", Auto = { 6 }, Props = { 4 }},
+        },
+    }
+}
+</pre>
+
 == EMV.Props ==
 To add static props (decorative), add prop information in this table.
 
