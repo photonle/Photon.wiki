@@ -12,6 +12,8 @@ local W = "WHITE"
 local CW = "C_WHITE"
 local SW = "S_WHITE"
 local G = "GREEN"
+local P = "Pink"
+local PU = "Purple
 local RB = "BLUE/RED"
 </pre>
 
@@ -80,6 +82,22 @@ local RB = "BLUE/RED"
 <strong>Abbreviation:</strong> CW
 
 <strong>Purpose:</strong> Cool or hard white light, generally from a xenon bulb. Cool is an allusion to the bluish appearance, although it imitates a higher color temperature.
+
+=== Pink ===
+
+<strong>Index:</strong> PINK
+
+<strong>Abbreviation:</strong> P
+
+<strong>Purpose:</strong> A pink styled lighting. 
+
+=== Purple ===
+
+<strong>Index:</strong> PURPLE
+
+<strong>Abbreviation:</strong> PU
+
+<strong>Purpose:</strong> A purple styled light, like the colour found on Metro State escort.
 
 == Specialty Colors ==
 
