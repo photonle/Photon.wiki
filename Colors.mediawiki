@@ -13,7 +13,7 @@ local CW = "C_WHITE"
 local SW = "S_WHITE"
 local G = "GREEN"
 local P = "Pink"
-local PU = "Purple
+local PU = "Purple"
 local RB = "BLUE/RED"
 </pre>
 
