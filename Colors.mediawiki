@@ -89,7 +89,7 @@ local RB = "BLUE/RED"
 
 <strong>Abbreviation:</strong> P
 
-<strong>Purpose:</strong> A pink styled lighting. 
+<strong>Purpose:</strong> A pink styled color for emergency lighting. 
 
 === Purple ===
 
