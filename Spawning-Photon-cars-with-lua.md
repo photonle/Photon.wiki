@@ -6,6 +6,10 @@ If you, your addon, or your gamemode spawns vehicles without referencing the Veh
 
 I would strongly suggest you always spawn cars by referencing the Vehicles list. All the information needed to spawn the car correctly is held in that list, and at the very least, have it pull the VehicleTable when someone spawns a Photon car.
 
+
+***
+> ⚠️ **_NOTE:_** Since [Photon Version 76.3](https://github.com/photonle/Photon/releases/tag/v76.3) this part is not needed anymore. Before that update, Photon used .VehicleTable to get the vehicle data. This was changed because [Facepunch removed setting the .VehicleTable in the sandbox gamemode](https://github.com/Facepunch/garrysmod/commit/960e0d325d557b6173cc52073cf8e01a60333dc0). **But it is still good practice to get the VehicleTable from the Vehicles list.** The Vehicle Table supports some properties, which you might look over when implementing your custom spawn code, such as [setting the collision group](https://github.com/Facepunch/garrysmod/blob/3d44e02ab1335d8927e6e07a4e7c86a7e6c353ce/garrysmod/gamemodes/sandbox/gamemode/commands.lua#L1023) or [spawning the vehicle with an offset](https://github.com/Facepunch/garrysmod/blob/3d44e02ab1335d8927e6e07a4e7c86a7e6c353ce/garrysmod/gamemodes/sandbox/gamemode/commands.lua#L1074-L1076). Latter is used by [TDMs Dodge RAM 3500](https://svn.code.sf.net/p/tdmcarssvn/code/trunk/lua/autorun/tdmcars_dodge.lua#:~:text=Offset%20=%2040). If you do not implement the offset, that vehicle is going to spawn inside the ground.
+
 To get a vehicle from that beloved table, all you need to do is:
 
 ```lua
@@ -15,6 +19,8 @@ local _____carInfo = list.Get("Vehicles")["vehiclename"]
 I'm just kidding about the underscores. If you have underscores in front of your variables, then go fuck yourself. There's no way around that. You're just a jackass who has never coded in a professional environment. Try pulling that shit in the .NET industry and see how fast your ass gets kicked out.
 
 I digress.
+***
+> ⚠️ **_NOTE:_** This is the important part.
 
 For Photon, I personally (and urge others) to make the appearance name the same as the index name. As long as there aren't any quotes in the name, it should index just fine. So to get the Photon vehicle info from the Vehicles list, just right-click>copy on the Sandbox menu over any Photon car, and that should work as a correct index.
 
