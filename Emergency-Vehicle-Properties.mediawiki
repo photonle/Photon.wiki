@@ -3,12 +3,12 @@ This page is designed to serve as a reference for the different sections in an e
 == EMV.Siren ==
 <code>EMV.Siren = 1</code>
 
-This defines the default siren driver used by the vehicle. The number references how the sirens are internally indexed. For a complete list of available sirens, please see the [[Siren Index]].
+This defines the default siren driver used by the vehicle. For one of Photon's built-in sirens, this is a number referencing how the siren is internally indexed; for a complete list of available sirens, please see the [[Siren Index]]. If you're using a [[Custom-Sirens|custom siren]], use the string identifier you registered it with instead, e.g. <code>EMV.Siren = "author_sirenname"</code>.
 
 == EMV.AuxiliarySiren ==
 <code>EMV.AuxiliarySiren = 1</code>
 
-This defines the secondary siren driver used by the vehicle. The number references how the sirens are internally indexed. For a complete list of available sirens, please see the [[Siren Index]].
+This defines the secondary siren driver used by the vehicle. As with <code>EMV.Siren</code>, this accepts either the numeric index of a built-in siren (see the [[Siren Index]]) or the string identifier of a [[Custom-Sirens|custom siren]].
 
 == EMV.RadarDisabled ==
 <code>EMV.RadarDisabled = true</code>

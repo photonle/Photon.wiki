@@ -15,6 +15,7 @@ Check out the [Component Library](Components)
 
 ## Developer Reference
 - [EMV Vehicle Properties](Emergency-Vehicle-Properties)
+- [Custom Sirens](Custom-Sirens)
 - [Supported Meta Properties](Meta-Template-Properties)
 - [Colors](Colors)
 - How do I...
